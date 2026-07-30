@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Trends | SteadyBand</title>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0f6b35">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+<main class="app-shell">
+
+<header class="app-header">
+  <button class="hamburger" id="openSidebar" aria-label="Open menu">☰</button>
+  <div class="brand-block">
+    <h1>SteadyBand</h1>
+    <p>Health and activity overview</p>
+  </div>
+  <button class="bell" aria-label="Notifications">♢<i>2</i></button>
+</header>
+
+
+<section class="tab-strip">
+  <button class="active">Heart Rate</button><button>Stress Score</button><button>Activity</button><button>Sleep</button>
+</section>
+<section class="content-card">
+  <div class="date-row"><button>‹</button><strong>Today</strong><button>›</button></div>
+  <h2>Heart Rate <small>(bpm)</small></h2>
+  <div class="stat-row"><span>Avg <b>72</b></span><span>Min <b>60</b></span><span>Max <b>102</b></span></div>
+  <svg class="large-chart" viewBox="0 0 600 210" preserveAspectRatio="none">
+    <defs><linearGradient id="fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#43b055" stop-opacity=".35"/><stop offset="1" stop-color="#43b055" stop-opacity=".03"/></linearGradient></defs>
+    <path d="M0 150 L25 128 L50 143 L75 105 L100 121 L125 74 L150 92 L175 55 L200 110 L225 135 L250 114 L275 145 L300 99 L325 125 L350 90 L375 130 L400 108 L425 78 L450 115 L475 56 L500 126 L525 91 L550 136 L575 112 L600 143 L600 210 L0 210 Z" fill="url(#fill)"/>
+    <polyline points="0,150 25,128 50,143 75,105 100,121 125,74 150,92 175,55 200,110 225,135 250,114 275,145 300,99 325,125 350,90 375,130 400,108 425,78 450,115 475,56 500,126 525,91 550,136 575,112 600,143"/>
+  </svg>
+  <div class="chart-labels"><span>12 AM</span><span>6 AM</span><span>12 PM</span><span>6 PM</span><span>12 AM</span></div>
+</section>
+<section class="content-card">
+  <h2>Resting Heart Rate <small>(bpm)</small></h2>
+  <div class="resting-main"><strong>64</strong><span>▼ 3</span><small>vs yesterday (67)</small></div>
+  <svg class="small-chart" viewBox="0 0 600 150" preserveAspectRatio="none">
+    <polyline points="20,55 110,70 200,88 290,65 380,66 470,70 580,100"/>
+    <g><circle cx="20" cy="55" r="5"/><circle cx="110" cy="70" r="5"/><circle cx="200" cy="88" r="5"/><circle cx="290" cy="65" r="5"/><circle cx="380" cy="66" r="5"/><circle cx="470" cy="70" r="5"/><circle cx="580" cy="100" r="5"/></g>
+  </svg>
+  <div class="chart-labels"><span>Jul 24</span><span>Jul 25</span><span>Jul 26</span><span>Jul 27</span><span>Jul 28</span><span>Jul 29</span><span>Today</span></div>
+</section>
+
+
+<nav class="bottom-nav">
+  <a class="nav-item " href="index.html"><span>⌂</span><small>Dashboard</small></a>
+  <a class="nav-item active" href="trends.html"><span>⌁</span><small>Trends</small></a>
+  <a class="nav-item " href="alerts.html"><span>♢</span><small>Alerts</small><i class="badge">2</i></a>
+  <a class="nav-item " href="settings.html"><span>⚙</span><small>Settings</small></a>
+</nav>
+
+
+<div class="overlay" id="overlay"></div>
+<aside class="sidebar" id="sidebar" aria-hidden="true">
+  <button class="close-sidebar" id="closeSidebar" aria-label="Close menu">×</button>
+  <div class="sidebar-profile">
+    <img src="assets/john-profile.png" alt="John D.">
+    <div>
+      <h3>John D.</h3>
+      <p>U.S. Army Veteran</p>
+      <span>Age 87 · Male</span>
+    </div>
+  </div>
+  <nav class="sidebar-nav">
+    <a href="index.html"><span>⌂</span>Dashboard</a>
+    <a href="trends.html"><span>⌁</span>Trends</a>
+    <a href="alerts.html"><span>♢</span>Alerts <i>2</i></a>
+    <a href="settings.html"><span>⚙</span>Settings</a>
+  </nav>
+  <div class="sidebar-footer">
+    <a href="#"><span>ⓘ</span>About SteadyBand</a>
+    <a href="#"><span>↪</span>Logout</a>
+  </div>
+</aside>
+
+</main>
+<script src="script.js"></script>
+</body>
+</html>

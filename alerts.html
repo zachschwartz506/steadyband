@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Alerts | SteadyBand</title>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0f6b35">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+<main class="app-shell">
+
+<header class="app-header">
+  <button class="hamburger" id="openSidebar" aria-label="Open menu">☰</button>
+  <div class="brand-block">
+    <h1>SteadyBand</h1>
+    <p>Recent health events</p>
+  </div>
+  <button class="bell" aria-label="Notifications">♢<i>2</i></button>
+</header>
+
+
+<section class="filter-strip">
+  <button class="active">All</button><button>Stress</button><button>Motion</button><button>Heart Rate</button><button>System</button>
+</section>
+<h2 class="section-label">Today</h2>
+<section class="alert-list">
+  <article><span class="warning">△</span><div><h3>Elevated Stress Event</h3><p>Stress score reached 78</p><small>Duration: 4 min</small></div><time>9:32 AM</time></article>
+  <article><span class="motion">↟</span><div><h3>Motion-Based Agitation</h3><p>Detected moderate movement</p><small>Duration: 3 min</small></div><time>7:45 AM</time></article>
+  <article><span class="heart">♡</span><div><h3>High Heart Rate</h3><p>Heart rate reached 102 bpm</p><small>Duration: 2 min</small></div><time>6:21 AM</time></article>
+</section>
+<h2 class="section-label">Yesterday</h2>
+<section class="alert-list">
+  <article><span class="warning">△</span><div><h3>Elevated Stress Event</h3><p>Stress score reached 76</p><small>Duration: 5 min</small></div><time>8:15 PM</time></article>
+</section>
+
+
+<nav class="bottom-nav">
+  <a class="nav-item " href="index.html"><span>⌂</span><small>Dashboard</small></a>
+  <a class="nav-item " href="trends.html"><span>⌁</span><small>Trends</small></a>
+  <a class="nav-item active" href="alerts.html"><span>♢</span><small>Alerts</small><i class="badge">2</i></a>
+  <a class="nav-item " href="settings.html"><span>⚙</span><small>Settings</small></a>
+</nav>
+
+
+<div class="overlay" id="overlay"></div>
+<aside class="sidebar" id="sidebar" aria-hidden="true">
+  <button class="close-sidebar" id="closeSidebar" aria-label="Close menu">×</button>
+  <div class="sidebar-profile">
+    <img src="assets/john-profile.png" alt="John D.">
+    <div>
+      <h3>John D.</h3>
+      <p>U.S. Army Veteran</p>
+      <span>Age 87 · Male</span>
+    </div>
+  </div>
+  <nav class="sidebar-nav">
+    <a href="index.html"><span>⌂</span>Dashboard</a>
+    <a href="trends.html"><span>⌁</span>Trends</a>
+    <a href="alerts.html"><span>♢</span>Alerts <i>2</i></a>
+    <a href="settings.html"><span>⚙</span>Settings</a>
+  </nav>
+  <div class="sidebar-footer">
+    <a href="#"><span>ⓘ</span>About SteadyBand</a>
+    <a href="#"><span>↪</span>Logout</a>
+  </div>
+</aside>
+
+</main>
+<script src="script.js"></script>
+</body>
+</html>

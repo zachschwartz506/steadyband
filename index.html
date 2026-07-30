@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>SteadyBand Dashboard</title>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0f6b35">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+<main class="app-shell">
+
+<header class="app-header">
+  <button class="hamburger" id="openSidebar" aria-label="Open menu">☰</button>
+  <div class="brand-block">
+    <h1>SteadyBand</h1>
+    <p>Caregiver Dashboard</p>
+  </div>
+  <button class="bell" aria-label="Notifications">♢<i>2</i></button>
+</header>
+
+<section class="profile-section">
+  <img class="profile-photo" src="assets/john-profile.png" alt="John D.">
+  <div class="profile-details">
+    <h2>John D.</h2>
+    <p>U.S. Army Veteran</p>
+    <div class="demographics"><span>Age 87</span><b>•</b><span>DOB: 05/14/1937</span><b>•</b><span>Male</span></div>
+    <div class="connected"><i></i>SteadyBand Connected</div>
+    <small>Last updated: 10:43 AM</small>
+  </div>
+</section>
+
+<section class="metric-grid">
+  <article class="metric-card">
+    <h3>Heart Rate</h3>
+    <div class="heart-reading"><span>♡</span><strong id="heartRate">72</strong><small>bpm</small></div>
+    <svg class="sparkline" viewBox="0 0 180 52" preserveAspectRatio="none">
+      <polyline points="0,31 16,21 32,34 48,24 64,30 80,16 96,32 112,21 128,36 144,20 160,28 180,18"/>
+    </svg>
+    <p>Resting: 64 bpm</p>
+  </article>
+
+  <article class="metric-card">
+    <h3>Motion Activity</h3>
+    <div class="motion-reading"><span>↟</span><strong>Calm</strong></div>
+    <p>Low movement</p>
+    <div class="motion-level">
+      <i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i>
+      <i></i><i></i><i></i><i></i><i></i><i></i>
+    </div>
+  </article>
+
+  <article class="metric-card">
+    <h3>Stress Score</h3>
+    <div class="gauge-wrap">
+      <svg class="stress-svg" viewBox="0 0 120 72" aria-label="Stress score 12 out of 100">
+        <path class="gauge-bg" d="M15 60 A45 45 0 0 1 105 60"/>
+        <path class="gauge-value" d="M15 60 A45 45 0 0 1 105 60" pathLength="100"/>
+      </svg>
+      <div class="gauge-number"><strong>12</strong><span>/100</span></div>
+    </div>
+    <div class="stress-low">Low</div>
+    <p>Based on HR, HRV & motion</p>
+  </article>
+</section>
+
+<section class="summary-card">
+  <h3>Today's Summary</h3>
+  <div class="summary-row"><span>♡</span><p>Resting heart rate</p><strong>64 bpm</strong></div>
+  <div class="summary-row"><span>↟</span><p>Motion-based agitation events</p><strong>3</strong></div>
+  <div class="summary-row"><span>△</span><p>Elevated stress events</p><strong>2</strong></div>
+  <div class="summary-row"><span>▣</span><p>Band battery</p><strong>85%</strong></div>
+  <div class="summary-row"><span>⌁</span><p>Band connection</p><strong class="green">Connected</strong></div>
+</section>
+
+<aside class="support-note"><span>♢</span><p>SteadyBand is providing continuous monitoring and support.</p></aside>
+<a class="event-log" href="alerts.html">View event log <span>›</span></a>
+
+
+<nav class="bottom-nav">
+  <a class="nav-item active" href="index.html"><span>⌂</span><small>Dashboard</small></a>
+  <a class="nav-item " href="trends.html"><span>⌁</span><small>Trends</small></a>
+  <a class="nav-item " href="alerts.html"><span>♢</span><small>Alerts</small><i class="badge">2</i></a>
+  <a class="nav-item " href="settings.html"><span>⚙</span><small>Settings</small></a>
+</nav>
+
+
+<div class="overlay" id="overlay"></div>
+<aside class="sidebar" id="sidebar" aria-hidden="true">
+  <button class="close-sidebar" id="closeSidebar" aria-label="Close menu">×</button>
+  <div class="sidebar-profile">
+    <img src="assets/john-profile.png" alt="John D.">
+    <div>
+      <h3>John D.</h3>
+      <p>U.S. Army Veteran</p>
+      <span>Age 87 · Male</span>
+    </div>
+  </div>
+  <nav class="sidebar-nav">
+    <a href="index.html"><span>⌂</span>Dashboard</a>
+    <a href="trends.html"><span>⌁</span>Trends</a>
+    <a href="alerts.html"><span>♢</span>Alerts <i>2</i></a>
+    <a href="settings.html"><span>⚙</span>Settings</a>
+  </nav>
+  <div class="sidebar-footer">
+    <a href="#"><span>ⓘ</span>About SteadyBand</a>
+    <a href="#"><span>↪</span>Logout</a>
+  </div>
+</aside>
+
+</main>
+<script src="script.js"></script>
+</body>
+</html>

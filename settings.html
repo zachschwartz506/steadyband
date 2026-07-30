@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Settings | SteadyBand</title>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0f6b35">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+<main class="app-shell">
+
+<header class="app-header">
+  <button class="hamburger" id="openSidebar" aria-label="Open menu">☰</button>
+  <div class="brand-block">
+    <h1>SteadyBand</h1>
+    <p>Profile, alerts and device</p>
+  </div>
+  <button class="bell" aria-label="Notifications">♢<i>2</i></button>
+</header>
+
+
+<section class="settings-group">
+  <h2>Patient Profile</h2>
+  <div><span>Name</span><strong>John D.</strong></div>
+  <div><span>Age</span><strong>87</strong></div>
+  <div><span>Date of Birth</span><strong>05/14/1937</strong></div>
+  <div><span>Gender</span><strong>Male</strong></div>
+  <div><span>Veteran Status</span><strong>U.S. Army Veteran</strong></div>
+</section>
+<section class="settings-group">
+  <h2>Notifications</h2>
+  <label><span>Caregiver Alerts</span><input type="checkbox" checked></label>
+  <label><span>Daily Summary</span><input type="checkbox" checked></label>
+  <label><span>Low Battery Alerts</span><input type="checkbox" checked></label>
+</section>
+<section class="settings-group">
+  <h2>Band Settings</h2>
+  <div><span>Vibration</span><strong>On</strong></div>
+  <div><span>Band Battery</span><strong>85%</strong></div>
+  <div><span>Firmware Version</span><strong>1.2.4</strong></div>
+</section>
+
+
+<nav class="bottom-nav">
+  <a class="nav-item " href="index.html"><span>⌂</span><small>Dashboard</small></a>
+  <a class="nav-item " href="trends.html"><span>⌁</span><small>Trends</small></a>
+  <a class="nav-item " href="alerts.html"><span>♢</span><small>Alerts</small><i class="badge">2</i></a>
+  <a class="nav-item active" href="settings.html"><span>⚙</span><small>Settings</small></a>
+</nav>
+
+
+<div class="overlay" id="overlay"></div>
+<aside class="sidebar" id="sidebar" aria-hidden="true">
+  <button class="close-sidebar" id="closeSidebar" aria-label="Close menu">×</button>
+  <div class="sidebar-profile">
+    <img src="assets/john-profile.png" alt="John D.">
+    <div>
+      <h3>John D.</h3>
+      <p>U.S. Army Veteran</p>
+      <span>Age 87 · Male</span>
+    </div>
+  </div>
+  <nav class="sidebar-nav">
+    <a href="index.html"><span>⌂</span>Dashboard</a>
+    <a href="trends.html"><span>⌁</span>Trends</a>
+    <a href="alerts.html"><span>♢</span>Alerts <i>2</i></a>
+    <a href="settings.html"><span>⚙</span>Settings</a>
+  </nav>
+  <div class="sidebar-footer">
+    <a href="#"><span>ⓘ</span>About SteadyBand</a>
+    <a href="#"><span>↪</span>Logout</a>
+  </div>
+</aside>
+
+</main>
+<script src="script.js"></script>
+</body>
+</html>
